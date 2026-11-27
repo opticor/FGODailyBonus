@@ -5,9 +5,9 @@ name: Python package
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '30 5,16 * * *'
-      timezone: 'Asia/Shanghai'
+  # schedule:
+  #   - cron: '30 5,16 * * *'
+  #     timezone: 'Asia/Shanghai'
 
 jobs:
   build:
